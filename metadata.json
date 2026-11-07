@@ -1,0 +1,5 @@
+{
+  "name": "SkinSafe",
+  "description": "Scientific cosmetic ingredient and skin permeability platform with molecular descriptor calculation, drug-likeness evaluation, and Potts-Guy transdermal permeability modeling.",
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
