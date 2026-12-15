@@ -208,3 +208,10 @@ For full mathematical descriptions, derivations, references, and parameter bound
 - **Drug-likeness vs Safety**: Lipinski and Ghose rules model small-molecule oral druggability, not topical safety or skin irritation.
 - **Empirical Permeability**: The Potts–Guy equation is an empirical linear regression model ($n \approx 90$ compounds). It is a model prediction and should never be conflated with laboratory-measured transdermal flux.
 
+## Copyright & Intellectual Property
+
+© 2026 Pritom Sen (RAJ-multi). All Rights Reserved.
+
+SkinSafe is a proprietary project made available for demonstration and academic evaluation. Unauthorized reproduction, redistribution, modification, or commercial use is prohibited.
+
+See the [LICENSE](./LICENSE) file for details.
